@@ -66,3 +66,4 @@ Yes, the cab section lets you bypass the stock IRs and load third-party impulse 
 Shreddage 3 Jupiter is a product of Impact Soundworks and runs inside Native Instruments Kontakt. Kontakt, Windows, and all other trademarks belong to their respective owners.
 
 <!-- m:f719cf7b39 -->
+
